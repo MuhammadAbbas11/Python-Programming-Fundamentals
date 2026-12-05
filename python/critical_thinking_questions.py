@@ -1,0 +1,6 @@
+question1 = str(input("why corruption is a common issue in our country ? "))
+question2 = str(input("would you think why you are a Muslim ? "))
+question3 = str(input("why we prefer cramming over learning ? "))
+question4 = str(input("why we encourage following over critical thinking ? "))
+print("thanks for thinking")
+a = str(input())
